@@ -11,4 +11,4 @@ _Test_
 > Test
 
 ***
-[Test](test://test)
+[Test](example.com)
